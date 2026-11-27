@@ -1,4 +1,4 @@
-# Sistema de Administración de Personas - Examen Frontend (React)
+# Sistema de Administración de Personas - Frontend (React)
 
 Aplicación web interactiva para la gestión de personas (CRUD), desarrollada como prueba técnica para desarrollador Frontend React.
 
